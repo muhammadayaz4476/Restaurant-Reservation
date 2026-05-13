@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="Aureum logo">
+  <defs>
+    <linearGradient id="aureumGoldApple" x1="28" y1="26" x2="152" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7E3A3"/>
+      <stop offset="0.5" stop-color="#D7A93A"/>
+      <stop offset="1" stop-color="#8E6517"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="44" fill="#090909"/>
+  <circle cx="90" cy="90" r="68" fill="url(#aureumGoldApple)" fill-opacity="0.12" stroke="url(#aureumGoldApple)" stroke-width="3"/>
+  <path d="M90 38 52 140h15.7l8.4-21.8h49.8l8.4 21.8H150L112 38h-22zm0 24.3 17 43.4H73L90 62.3z" fill="url(#aureumGoldApple)"/>
+  <path d="M65 134h50" stroke="url(#aureumGoldApple)" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+</svg>
